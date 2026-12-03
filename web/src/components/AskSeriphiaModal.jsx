@@ -26,7 +26,7 @@ export default function AskSeriphiaModal() {
         aria-label={`${launcherLabel} — Open Curriculum Guide`}
       >
         <img
-          src={assetPath('/assets/characters/SERIPHIA-320.webp')}
+          src={assetPath('/assets/characters/seriphia-selfie.webp')}
           alt=""
           aria-hidden="true"
           width="34"
