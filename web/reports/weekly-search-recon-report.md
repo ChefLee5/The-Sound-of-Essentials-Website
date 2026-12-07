@@ -1,5 +1,5 @@
 # SOE Agentic Search Recon & Autonomous Work Order
-**Generated:** November 30, 2026 (2026-11-30T06:51:23.385Z)  
+**Generated:** December 7, 2026 (2026-12-07T06:51:07.232Z)  
 **Overall Search Readiness Score:** **75 / 100**  
 
 ---
